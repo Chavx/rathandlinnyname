@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ប្រព័ន្ធបង្កើតលីងអញ្ជើញស្វ័យប្រវត្តិ - LMBPRINTING</title>
+    <title>ប្រព័ន្ធបង្កើតលីងអញ្ជើញស្វ័យប្រវត្តិ - LYMEY Printing</title>
     <!-- QR library is loaded on demand with a fallback source. -->
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap');
 
         body { 
             font-family: 'Kantumruy Pro', 'Khmer OS Siemreap', sans-serif; 
-            background: #808080 url('./samnangandsenghorng.jpg') no-repeat center center fixed; 
+            background: #808080 url('./rathandlinny.jpg') no-repeat center center fixed; 
             background-size: cover;
             display: flex; 
             justify-content: center; 
@@ -313,7 +313,7 @@
 
     <div class="card">
         <h2>បង្កើតលីងអញ្ជើញភ្ញៀវ</h2>
-        <h2 class="names">អៀម សំណាង និង ស្រី សេងហ៊ង</h2>
+        <h2 class="names">រិន រីណារត្ន័ និង សេង លីននី</h2>
         
         <label for="guestName">ឈ្មោះភ្ញៀវ៖</label>
         <input type="text" id="guestName" placeholder="ឧ. លោក និង លោកស្រី សុខ សុភា">
@@ -328,13 +328,13 @@
                 <div class="wedding-qr-card" id="weddingQrCard">
                     <div class="qr-card-overline">WEDDING INVITATION</div>
                     <div class="qr-card-photo-frame">
-                        <img id="qrCardPhoto" src="./samnangandsenghorng.jpg" alt="រូបថតគូស្វាមីភរិយា" onerror="this.style.display='none'; document.getElementById('qrPhotoFallback').style.display='flex';">
-                        <div id="qrPhotoFallback" class="qr-photo-fallback">💍<br>អៀម សំណាង និង ស្រី សេងហ៊ង</div>
+                        <img id="qrCardPhoto" src="./rathandlinny.jpg" alt="រូបថតគូស្វាមីភរិយា" onerror="this.style.display='none'; document.getElementById('qrPhotoFallback').style.display='flex';">
+                        <div id="qrPhotoFallback" class="qr-photo-fallback">💍<br>រិន រីណារត្ន័ និង សេង លីននី</div>
                     </div>
                     <div class="qr-card-heading">សូមស្កេន QR Code</div>
-                    <div class="qr-card-description">ដើម្បីបើកកាតអញ្ជើញមង្គលការ<br>របស់ អៀម សំណាង និង ស្រី សេងហ៊ង</div>
+                    <div class="qr-card-description">ដើម្បីបើកកាតអញ្ជើញមង្គលការ<br>របស់ រិន រីណារត្ន័ និង សេង លីននី</div>
                     <div id="qrcode" class="design-qr"></div>
-                    <div class="qr-card-names">អៀម សំណាង <span>និង</span> ស្រី សេងហ៊ង</div>
+                    <div class="qr-card-names">រិន រីណារត្ន័ <span>និង</span> សេង លីននី</div>
                     <div class="qr-card-footer">សូមគោរពអញ្ជើញ និងរង់ចាំស្វាគមន៍ដោយក្តីរីករាយ</div>
                 </div>
             </div>
@@ -414,7 +414,7 @@
             }
 
             currentGuestName = name;
-            const baseUrl = "https://samnangandsenghorng.pages.dev/";
+            const baseUrl = "https://rathandlinny.pages.dev/";
             actualLinkToCopy = baseUrl + "?to=" + name;
             encodedQrLink = baseUrl + "?to=" + encodeURIComponent(name);
 
@@ -505,7 +505,7 @@
                 ctx.font = "bold 32px sans-serif";
                 ctx.fillText("♥", W / 2, py + 175);
                 ctx.font = "bold 24px sans-serif";
-                ctx.fillText("អៀម សំណាង និង ស្រី សេងហ៊ង", W / 2, py + 225);
+                ctx.fillText("រិន រីណារត្ន័ និង សេង លីននី", W / 2, py + 225);
             }
 
             ctx.fillStyle = "#5f4b32";
@@ -514,7 +514,7 @@
             ctx.fillStyle = "#6e675c";
             ctx.font = "22px sans-serif";
             ctx.fillText("ដើម្បីបើកកាតអញ្ជើញមង្គលការ", W / 2, 642);
-            ctx.fillText("របស់ អៀម សំណាង និង ស្រី សេងហ៊ង", W / 2, 676);
+            ctx.fillText("របស់ រិន រីណារត្ន័ និង សេង លីននី", W / 2, 676);
 
             const qrSize = 300, qx = (W - qrSize) / 2, qy = 710;
             ctx.fillStyle = "#ffffff";
@@ -533,7 +533,7 @@
             ctx.textAlign = "center";
             ctx.fillStyle = "#6b5330";
             ctx.font = "bold 27px sans-serif";
-            ctx.fillText("អៀម សំណាង និង ស្រី សេងហ៊ង", W / 2, 1090);
+            ctx.fillText("រិន រីណារត្ន័ និង សេង លីននី", W / 2, 1090);
             ctx.fillStyle = "#918473";
             ctx.font = "20px sans-serif";
             ctx.fillText("សូមគោរពអញ្ជើញ និងរង់ចាំស្វាគមន៍ដោយក្តីរីករាយ", W / 2, 1140);
@@ -559,7 +559,7 @@
         function copyFullMessage() {
             if (!actualLinkToCopy || !currentGuestName) return;
 
-            let fullText = `អាពាហ៍ពិពាហ៍ អៀម សំណាង និង ស្រី សេងហ៊ង 💍\nសូមគោរពអញ្ជើញ ${currentGuestName} ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ជ័យមង្គល ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ ❤️\n\n🔗 សូមចុចទីនេះដើម្បីបើកកាតអញ្ជើញ៖\n${actualLinkToCopy}`;
+            let fullText = `អាពាហ៍ពិពាហ៍ រិន រីណារត្ន័ និង សេង លីននី 💍\nសូមគោរពអញ្ជើញ ${currentGuestName} ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ជ័យមង្គល ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ ❤️\n\n🔗 សូមចុចទីនេះដើម្បីបើកកាតអញ្ជើញ៖\n${actualLinkToCopy}`;
 
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(fullText).then(() => {
@@ -589,7 +589,7 @@
         function shareToTelegram() {
             if (!actualLinkToCopy || !currentGuestName) return;
 
-            let messageText = `អាពាហ៍ពិពាហ៍ អៀម សំណាង និង ស្រី សេងហ៊ង 💍\nសូមគោរពអញ្ជើញ ${currentGuestName} ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ជ័យមង្គល ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ ❤️`;
+            let messageText = `អាពាហ៍ពិពាហ៍ រិន រីណារត្ន័ និង សេង លីននី 💍\nសូមគោរពអញ្ជើញ ${currentGuestName} ចូលរួមជាអធិបតី និងជាភ្ញៀវកិត្តិយស ដើម្បីប្រសិទ្ធពរជ័យ សិរីសួស្តី ជ័យមង្គល ក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ ❤️`;
             let telegramUrl = `https://t.me/share/url?url=${encodeURIComponent(actualLinkToCopy)}&text=${encodeURIComponent(messageText)}`;
             window.open(telegramUrl, '_blank', 'noopener,noreferrer');
         }
@@ -623,12 +623,12 @@
 
         (function restoreBackgroundImage() {
             const candidates = [
-                './samnangandsenghorng.jpg',
-                'samnangandsenghorng.jpg',
-                '/samnangandsenghorng.jpg',
-                './background/samnangandsenghorng.jpg',
-                'background/samnangandsenghorng.jpg',
-                '/background/samnangandsenghorng.jpg'
+                './rathandlinny.jpg',
+                'rathandlinny.jpg',
+                '/rathandlinny.jpg',
+                './background/rathandlinny.jpg',
+                'background/rathandlinny.jpg',
+                '/background/rathandlinny.jpg'
             ];
             let index = 0;
             function tryNextPath() {
